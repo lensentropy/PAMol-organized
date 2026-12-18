@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-14",
+  "host": "n50901",
+  "gpu_total": 8,
+  "gpu_used_for_benchmark": [0, 5, 6, 7],
+  "gpu_unavailable": {"1": "other user 21861 MiB"},
+  "model": "PaperMCF",
+  "params": 676197176,
+  "software": {"torch": "2.11.0+cu128", "cuda": "12.8", "cudnn": 91900, "bf16": true},
+  "single_gpu": [
+    {"batch": 1, "precision": "fp32", "step_s": 0.055470233169617134, "samples_s": 18.02768697478151, "peak_alloc_gb": 13.548440064},
+    {"batch": 2, "precision": "fp32", "step_s": 0.05895246680011042, "samples_s": 33.92563718803119, "peak_alloc_gb": 13.547808256},
+    {"batch": 4, "precision": "fp32", "step_s": 0.0626600512501318, "samples_s": 63.836526146977675, "peak_alloc_gb": 13.548217856},
+    {"batch": 8, "precision": "fp32", "step_s": 0.07161632727016695, "samples_s": 111.70637066908822, "peak_alloc_gb": 13.548583424},
+    {"batch": 16, "precision": "fp32", "step_s": 0.0868707661004737, "samples_s": 184.1816380610088, "peak_alloc_gb": 13.547855872},
+    {"batch": 32, "precision": "fp32", "step_s": 0.10711200930178165, "samples_s": 298.75268150223866, "peak_alloc_gb": 13.547687936},
+    {"batch": 64, "precision": "fp32", "step_s": 0.22483455569949, "samples_s": 284.65375262662604, "peak_alloc_gb": 15.473742336},
+    {"batch": 32, "precision": "bf16", "step_s": 0.12455361301545054, "samples_s": 256.6840243602369, "peak_alloc_gb": 13.546156032},
+    {"batch": 64, "precision": "bf16", "step_s": 0.19654466502834111, "samples_s": 325.44927504813853, "peak_alloc_gb": 13.809006592}
+  ],
+  "ddp": [
+    {"world": 2, "batch_per_gpu": 32, "global_batch": 64, "step_s": 0.18328261596616358, "samples_s": 349.7256712621952, "peak_alloc_gb": 16.251117568},
+    {"world": 4, "batch_per_gpu": 8, "global_batch": 32, "step_s": 0.2558524180203676, "samples_s": 125.00284403940542, "peak_alloc_gb": 16.253425152},
+    {"world": 4, "batch_per_gpu": 16, "global_batch": 64, "step_s": 0.26146243908442557, "samples_s": 244.74395879166343, "peak_alloc_gb": 16.251342848},
+    {"world": 4, "batch_per_gpu": 32, "global_batch": 128, "step_s": 0.265284730005367, "samples_s": 481.7856010461218, "peak_alloc_gb": 16.251117568}
+  ],
+  "nccl": {"world": 4, "tensor_mb": 256, "allreduce_s": 0.018801135697867722, "bandwidth_gb_s": 19.945603607474073},
+  "smoke": {"mcf_out": [4, 512], "ld": -0.004321345128118992, "lg": -0.012391851283609867, "mcf_grad_nonzero": true, "peak_alloc_gb": 7.80926208},
+  "estimates_2000ep": {
+    "1gpu_b64_h": 104.1,
+    "1gpu_b32_h": 99.1,
+    "2gpu_b32_global64_h": 84.8,
+    "4gpu_b16_global64_h": 121.0,
+    "4gpu_b32_global128_h": 61.4,
+    "8gpu": "not measured"
+  }
+}

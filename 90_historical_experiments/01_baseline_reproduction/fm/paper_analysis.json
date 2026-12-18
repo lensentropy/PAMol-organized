@@ -1,0 +1,49 @@
+{
+ "references": {
+  "n": 47,
+  "vina": -5.328
+ },
+ "pools": {
+  "main_g27": {
+   "overall": {
+    "n": 141,
+    "vina": -6.397,
+    "high_aff": 0.7589,
+    "ha_median": 27.0
+   },
+   "by_ha": {
+    "0-12": {
+     "n": 3,
+     "vina": -4.5,
+     "high_aff": 0.6667,
+     "ha_median": 11.0
+    },
+    "12-15": null,
+    "15-18": {
+     "n": 7,
+     "vina": -5.716,
+     "high_aff": 1.0,
+     "ha_median": 17.0
+    },
+    "18-22": {
+     "n": 6,
+     "vina": -5.455,
+     "high_aff": 0.6667,
+     "ha_median": 19.5
+    },
+    "22-99": {
+     "n": 125,
+     "vina": -6.526,
+     "high_aff": 0.752,
+     "ha_median": 28.0
+    }
+   },
+   "size_matched": {
+    "n": 9,
+    "vina": -5.808,
+    "high_aff": 0.8889,
+    "ha_median": 22.0
+   }
+  }
+ }
+}

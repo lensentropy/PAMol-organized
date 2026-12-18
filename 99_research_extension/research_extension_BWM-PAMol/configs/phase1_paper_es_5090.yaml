@@ -1,0 +1,67 @@
+# Phase B with early stopping: official 47 test set; v1 dev100 held out for early
+# stopping (not used in training, not the test set).  BWM refiner batch 64/lr 1e-4,
+# cap 2000 epochs, early stop on val CFM (patience 20 validations = 100k steps).
+seed: 0
+device: auto
+cpu_threads: 4
+allow_nonquality: true
+paths:
+  data_root: ../../data
+  prepared: phase1_paper_es
+  split_dir: dev_split
+  generator: official/PAMol/storage/cross_dock/mol_cross/2000_generator.pth
+  official_repo: official/PAMol
+  ddc_python: /home/jiangtao/bwm-pamol/env-ddc/bin/python
+  ddc_model: chembl_pretrained_cpu.zip
+  checkpoints: ../../checkpoints
+  logs: ../../logs
+  results: ../../results
+phase1_checkpoint: refiner_s0_paper_es_scale010.pt
+retrieval:
+  k: 8
+  min_qed: 0.75
+  logp_range: [-0.4, 5.6]
+  backfill_ineligible: true
+pairs:
+  max_distance: 1000000000.0
+  min_target_qed: 0.0
+  max_qed_drop: 1.0
+  second_donor: false
+options:
+  k: 4
+  min_count: 50
+  sampling: uniform
+  allow_hold: false
+  hold_probability: 0.0
+pca:
+  k: 128
+  scale_floor: 0.1
+model:
+  width: 384
+  depth: 2
+  policy_width: 256
+  dropout: 0.1
+  residual_scale: 0.10
+  d_r: 0
+train:
+  steps: 1170000
+  batch_size: 64
+  lr: 0.0001
+  weight_decay: 0.001
+  warmup_steps: 300
+  grad_clip: 5.0
+  ema_decay: 0.999
+  amp: false
+  option_weight: 0.5
+  hinge_weight: 1.0
+  hinge_quantile: 0.25
+  mmd_weight: 0.05
+  mmd_min_batch: 32
+  validate_every: 5000
+  log_every: 100
+  early_stop_patience: 20
+eval:
+  batch_size: 256
+  train_subset_pockets: 20
+  decode_limit: null
+ddc_device: cpu

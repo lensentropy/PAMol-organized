@@ -1,0 +1,20 @@
+{
+ "original": {
+  "validity": 0.9479,
+  "qed": 0.5666,
+  "ha_median": 24.0,
+  "ha_mean": 23.43
+ },
+ "pca128+resid": {
+  "validity": 0.9479,
+  "qed": 0.5716,
+  "ha_median": 24.0,
+  "ha_mean": 23.22
+ },
+ "pca128_only": {
+  "validity": 0.9479,
+  "qed": 0.5695,
+  "ha_median": 24.0,
+  "ha_mean": 23.31
+ }
+}

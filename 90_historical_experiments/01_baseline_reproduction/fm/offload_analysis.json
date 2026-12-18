@@ -1,0 +1,131 @@
+{
+ "references": {
+  "n": 47,
+  "vina": -5.961
+ },
+ "pools": {
+  "v1_gan": {
+   "overall": {
+    "n": 469,
+    "vina": -8.202,
+    "high_aff": 0.8806,
+    "ha_median": 27.0
+   },
+   "by_ha": {
+    "0-12": null,
+    "12-15": null,
+    "15-18": null,
+    "18-22": {
+     "n": 1,
+     "vina": -7.55,
+     "high_aff": 0.0,
+     "ha_median": 20.0
+    },
+    "22-99": {
+     "n": 468,
+     "vina": -8.204,
+     "high_aff": 0.8825,
+     "ha_median": 27.0
+    }
+   },
+   "size_matched": {
+    "n": 10,
+    "vina": -6.05,
+    "high_aff": 0.0,
+    "ha_median": 23.0
+   }
+  },
+  "main_g27": {
+   "overall": {
+    "n": 934,
+    "vina": -7.46,
+    "high_aff": 0.8351,
+    "ha_median": 28.0
+   },
+   "by_ha": {
+    "0-12": {
+     "n": 10,
+     "vina": -4.618,
+     "high_aff": 0.3,
+     "ha_median": 8.0
+    },
+    "12-15": {
+     "n": 6,
+     "vina": -5.698,
+     "high_aff": 0.6667,
+     "ha_median": 14.0
+    },
+    "15-18": {
+     "n": 32,
+     "vina": -6.388,
+     "high_aff": 0.7812,
+     "ha_median": 17.0
+    },
+    "18-22": {
+     "n": 88,
+     "vina": -6.764,
+     "high_aff": 0.8295,
+     "ha_median": 20.0
+    },
+    "22-99": {
+     "n": 798,
+     "vina": -7.629,
+     "high_aff": 0.8459,
+     "ha_median": 29.0
+    }
+   },
+   "size_matched": {
+    "n": 47,
+    "vina": -6.617,
+    "high_aff": 0.6383,
+    "ha_median": 21.0
+   }
+  },
+  "main_r16": {
+   "overall": {
+    "n": 1071,
+    "vina": -6.27,
+    "high_aff": 0.5873,
+    "ha_median": 16.0
+   },
+   "by_ha": {
+    "0-12": {
+     "n": 167,
+     "vina": -4.92,
+     "high_aff": 0.2754,
+     "ha_median": 10.0
+    },
+    "12-15": {
+     "n": 268,
+     "vina": -5.776,
+     "high_aff": 0.5336,
+     "ha_median": 13.0
+    },
+    "15-18": {
+     "n": 230,
+     "vina": -6.332,
+     "high_aff": 0.6609,
+     "ha_median": 16.0
+    },
+    "18-22": {
+     "n": 264,
+     "vina": -7.035,
+     "high_aff": 0.7121,
+     "ha_median": 19.0
+    },
+    "22-99": {
+     "n": 142,
+     "vina": -7.265,
+     "high_aff": 0.7042,
+     "ha_median": 24.0
+    }
+   },
+   "size_matched": {
+    "n": 343,
+    "vina": -6.265,
+    "high_aff": 0.5423,
+    "ha_median": 15.0
+   }
+  }
+ }
+}

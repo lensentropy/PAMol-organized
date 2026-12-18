@@ -1,0 +1,61 @@
+# Phase 3–5: immutable Phase 1 quality checkpoint and retrieval assets.
+seed: 0
+device: auto
+cpu_threads: 4
+ddc_device: cuda
+phase1_checkpoint: refiner_s0_scale010.pt
+paths:
+  data_root: ../../data
+  prepared: phase1_quality
+  generator: official/PAMol/storage/cross_dock/mol_cross/2000_generator.pth
+  official_repo: official/PAMol
+  ddc_python: /root/autodl-tmp/envs/pamol-ddc/bin/python
+  ddc_model: chembl_pretrained_cpu.zip
+  checkpoints: ../../checkpoints
+  results: ../../results
+rollout:
+  pockets: 80
+  starts: 8
+  steps: 6
+  random_branches: 1  # four fixed and one switching branch, plus the all-HOLD path
+  val_fraction: 0.2
+  batch_size: 256
+world_model:
+  members: 5
+  width: 256
+  layers: 3
+  fp_hidden: 256
+  option_dim: 32
+  hold_flag: true
+  qed_threshold: 0.75
+wm_train:
+  epochs: 30
+  batch_size: 256
+  lr: 0.0007
+  weight_decay: 0.001
+  terminal_weight: 1.0
+  immediate_weight: 1.0
+mpc:
+  horizon: 2
+  candidates: 8
+  w_ha: 0.05
+  w_div: 0.0
+  beta: 0.5
+  gamma: 0.01
+  rho: 0.0
+  cvar_alpha: 0.25
+evaluation:
+  pockets: 20
+  attempts: 32
+  decode_per_pocket: 16
+  batch_size: 128
+distill:
+  pockets: 80
+  starts: 8
+  teacher_mode: cvar
+  epochs: 12
+  batch_size: 128
+  lr: 0.0004
+  sensitivity: 2.0
+  min_weight: 0.25
+  max_weight: 3.0

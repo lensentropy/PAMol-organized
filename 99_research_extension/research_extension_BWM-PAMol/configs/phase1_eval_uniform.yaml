@@ -1,0 +1,57 @@
+seed: 0
+device: auto
+cpu_threads: 4
+paths:
+  # data_root and output dirs are relative to this config; data assets to data_root.
+  data_root: ../../data
+  prepared: phase1
+  generator: official/PAMol/storage/cross_dock/mol_cross/2000_generator.pth
+  official_repo: official/PAMol
+  ddc_python: /root/autodl-tmp/envs/pamol-ddc/bin/python
+  ddc_model: chembl_pretrained_cpu.zip
+  checkpoints: ../../checkpoints
+  logs: ../../logs
+  results: ../../results
+retrieval:
+  k: 8
+  min_qed: 0.75
+  logp_range: [-0.4, 5.6]
+  # Backfill skips to the next eligible conditioned pocket (the historical script).
+  # False uses the requested strict top-K shortlist before skipping ineligible donors.
+  backfill_ineligible: true
+pairs:
+  max_distance: 3.0
+  second_donor: false
+options:
+  k: 4
+  min_count: 50
+  sampling: uniform  # learned or uniform
+  allow_hold: false
+  hold_probability: 0.0  # explicit mass if allow_hold, since HOLD has no training labels
+pca:
+  k: 128
+  scale_floor: 0.1
+model:
+  width: 512
+  depth: 3
+  policy_width: 256
+  d_r: 0
+train:
+  steps: 20000
+  batch_size: 256
+  lr: 0.0002
+  weight_decay: 0.0001
+  warmup_steps: 300
+  grad_clip: 5.0
+  ema_decay: 0.999
+  amp: false
+  option_weight: 0.5
+  hinge_weight: 0.1
+  mmd_weight: 0.0
+  mmd_min_batch: 32
+  validate_every: 1000
+  log_every: 100
+eval:
+  batch_size: 256
+  train_subset_pockets: 20
+  decode_limit: null   # all with --decode, or use CLI cap

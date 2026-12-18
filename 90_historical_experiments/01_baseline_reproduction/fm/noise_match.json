@@ -1,0 +1,44 @@
+[
+ {
+  "noise": 0.0,
+  "nn_median": 3.03,
+  "validity": 0.9479,
+  "ha_median": 23.0,
+  "qed": 0.551
+ },
+ {
+  "noise": 0.5,
+  "nn_median": 11.64,
+  "validity": 0.901,
+  "ha_median": 23.0,
+  "qed": 0.554
+ },
+ {
+  "noise": 1.0,
+  "nn_median": 22.82,
+  "validity": 0.7917,
+  "ha_median": 22.5,
+  "qed": 0.533
+ },
+ {
+  "noise": 1.5,
+  "nn_median": 34.02,
+  "validity": 0.599,
+  "ha_median": 24.0,
+  "qed": 0.503
+ },
+ {
+  "noise": 2.0,
+  "nn_median": 45.37,
+  "validity": 0.0,
+  "ha_median": 0,
+  "qed": 0
+ },
+ {
+  "noise": 3.0,
+  "nn_median": 67.72,
+  "validity": 0.0,
+  "ha_median": 0,
+  "qed": 0
+ }
+]

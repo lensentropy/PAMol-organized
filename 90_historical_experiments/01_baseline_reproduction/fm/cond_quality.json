@@ -1,0 +1,20 @@
+{
+ "hgnn": {
+  "ridge_r2": 0.3864,
+  "ridge_r2_shuffled": -0.4047,
+  "test_between_pocket_cos": 0.0067,
+  "test_between_pocket_cos_min": -0.4282,
+  "test_between_pocket_cos_max": 0.752,
+  "cond_dim_std_median": 2449.422,
+  "cond_dim_std_max": 6904.43
+ },
+ "tape": {
+  "ridge_r2": 0.1198,
+  "ridge_r2_shuffled": -0.1427,
+  "test_between_pocket_cos": -0.0205,
+  "test_between_pocket_cos_min": -0.4301,
+  "test_between_pocket_cos_max": 0.4963,
+  "cond_dim_std_median": 0.279,
+  "cond_dim_std_max": 0.905
+ }
+}

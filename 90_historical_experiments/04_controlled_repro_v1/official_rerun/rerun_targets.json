@@ -1,0 +1,330 @@
+[
+  {
+    "arm": "D4",
+    "checkpoint": "/dev/shm/jiangtao_pamol_controlled_v1/checkpoints/D4/gen_g1_mlp.pt",
+    "base": "/dev/shm/jiangtao_pamol_controlled_v1/d4/data",
+    "cond_source": "e0",
+    "cond": "mlp",
+    "name": "g1"
+  },
+  {
+    "arm": "E1",
+    "checkpoint": "/dev/shm/jiangtao_pamol_controlled_v1/checkpoints/G1/gen_g1_mlp.pt",
+    "base": "/dev/shm/jiangtao_pamol_controlled_v1/e0/data",
+    "cond_source": "gcn",
+    "cond": "mlp",
+    "name": "g1"
+  },
+  {
+    "arm": "E1-G1",
+    "checkpoint": "/dev/shm/jiangtao_pamol_controlled_v1/checkpoints/E1-G1/gen_g1_mlp.pt",
+    "base": "/dev/shm/jiangtao_pamol_controlled_v1/e0/data",
+    "cond_source": "gcn",
+    "cond": "mlp",
+    "name": "g1"
+  },
+  {
+    "arm": "E1-G3",
+    "checkpoint": "/dev/shm/jiangtao_pamol_controlled_v1/checkpoints/E1-G3/gen_g3_mlp.pt",
+    "base": "/dev/shm/jiangtao_pamol_controlled_v1/e0/data",
+    "cond_source": "gcn",
+    "cond": "mlp",
+    "name": "g3"
+  },
+  {
+    "arm": "E1-G6",
+    "checkpoint": "/dev/shm/jiangtao_pamol_controlled_v1/checkpoints/E1-G6/gen_g6_mlp.pt",
+    "base": "/dev/shm/jiangtao_pamol_controlled_v1/e0/data",
+    "cond_source": "gcn",
+    "cond": "mlp",
+    "name": "g6"
+  },
+  {
+    "arm": "E2",
+    "checkpoint": "/dev/shm/jiangtao_pamol_controlled_v1/checkpoints/G1/gen_g1_mlp.pt",
+    "base": "/dev/shm/jiangtao_pamol_controlled_v1/e0/data",
+    "cond_source": "gat",
+    "cond": "mlp",
+    "name": "g1"
+  },
+  {
+    "arm": "E3",
+    "checkpoint": "/dev/shm/jiangtao_pamol_controlled_v1/checkpoints/G1/gen_g1_mlp.pt",
+    "base": "/dev/shm/jiangtao_pamol_controlled_v1/e0/data",
+    "cond_source": "sage",
+    "cond": "mlp",
+    "name": "g1"
+  },
+  {
+    "arm": "E3-G1",
+    "checkpoint": "/dev/shm/jiangtao_pamol_controlled_v1/checkpoints/E3-G1/gen_g1_mlp.pt",
+    "base": "/dev/shm/jiangtao_pamol_controlled_v1/e0/data",
+    "cond_source": "sage",
+    "cond": "mlp",
+    "name": "g1"
+  },
+  {
+    "arm": "E3-G3",
+    "checkpoint": "/dev/shm/jiangtao_pamol_controlled_v1/checkpoints/E3-G3/gen_g3_mlp.pt",
+    "base": "/dev/shm/jiangtao_pamol_controlled_v1/e0/data",
+    "cond_source": "sage",
+    "cond": "mlp",
+    "name": "g3"
+  },
+  {
+    "arm": "E3-G6",
+    "checkpoint": "/dev/shm/jiangtao_pamol_controlled_v1/checkpoints/E3-G6/gen_g6_mlp.pt",
+    "base": "/dev/shm/jiangtao_pamol_controlled_v1/e0/data",
+    "cond_source": "sage",
+    "cond": "mlp",
+    "name": "g6"
+  },
+  {
+    "arm": "E4",
+    "checkpoint": "/dev/shm/jiangtao_pamol_controlled_v1/checkpoints/G1/gen_g1_mlp.pt",
+    "base": "/dev/shm/jiangtao_pamol_controlled_v1/e0/data",
+    "cond_source": "egnn",
+    "cond": "mlp",
+    "name": "g1"
+  },
+  {
+    "arm": "E5",
+    "checkpoint": "/dev/shm/jiangtao_pamol_controlled_v1/checkpoints/G1/gen_g1_mlp.pt",
+    "base": "/dev/shm/jiangtao_pamol_controlled_v1/e0/data",
+    "cond_source": "esm2",
+    "cond": "mlp",
+    "name": "g1"
+  },
+  {
+    "arm": "E6",
+    "checkpoint": "/dev/shm/jiangtao_pamol_controlled_v1/checkpoints/G1/gen_g1_mlp.pt",
+    "base": "/dev/shm/jiangtao_pamol_controlled_v1/e0/data",
+    "cond_source": "prott5",
+    "cond": "mlp",
+    "name": "g1"
+  },
+  {
+    "arm": "E7",
+    "checkpoint": "/dev/shm/jiangtao_pamol_controlled_v1/checkpoints/G1/gen_g1_mlp.pt",
+    "base": "/dev/shm/jiangtao_pamol_controlled_v1/e0/data",
+    "cond_source": "bilstm",
+    "cond": "mlp",
+    "name": "g1"
+  },
+  {
+    "arm": "E8",
+    "checkpoint": "/dev/shm/jiangtao_pamol_controlled_v1/checkpoints/G1/gen_g1_mlp.pt",
+    "base": "/dev/shm/jiangtao_pamol_controlled_v1/e0/data",
+    "cond_source": "transformer",
+    "cond": "mlp",
+    "name": "g1"
+  },
+  {
+    "arm": "G1",
+    "checkpoint": "/dev/shm/jiangtao_pamol_controlled_v1/checkpoints/G1/gen_g1_mlp.pt",
+    "base": "/dev/shm/jiangtao_pamol_controlled_v1/e0/data",
+    "cond_source": "e0",
+    "cond": "mlp",
+    "name": "g1"
+  },
+  {
+    "arm": "G1-C1",
+    "checkpoint": "/dev/shm/jiangtao_pamol_controlled_v1/checkpoints/G1-C1/gen_g1_concat.pt",
+    "base": "/dev/shm/jiangtao_pamol_controlled_v1/e0/data",
+    "cond_source": "e0",
+    "cond": "concat",
+    "name": "g1"
+  },
+  {
+    "arm": "G1-C2",
+    "checkpoint": "/dev/shm/jiangtao_pamol_controlled_v1/checkpoints/G1-C2/gen_g1_linear.pt",
+    "base": "/dev/shm/jiangtao_pamol_controlled_v1/e0/data",
+    "cond_source": "e0",
+    "cond": "linear",
+    "name": "g1"
+  },
+  {
+    "arm": "G2",
+    "checkpoint": "/dev/shm/jiangtao_pamol_controlled_v1/checkpoints/G2/gen_g2_mlp.pt",
+    "base": "/dev/shm/jiangtao_pamol_controlled_v1/e0/data",
+    "cond_source": "e0",
+    "cond": "mlp",
+    "name": "g2"
+  },
+  {
+    "arm": "G3",
+    "checkpoint": "/dev/shm/jiangtao_pamol_controlled_v1/checkpoints/G3/gen_g3_mlp.pt",
+    "base": "/dev/shm/jiangtao_pamol_controlled_v1/e0/data",
+    "cond_source": "e0",
+    "cond": "mlp",
+    "name": "g3"
+  },
+  {
+    "arm": "G4",
+    "checkpoint": "/dev/shm/jiangtao_pamol_controlled_v1/checkpoints/G4/gen_g4_mlp.pt",
+    "base": "/dev/shm/jiangtao_pamol_controlled_v1/e0/data",
+    "cond_source": "e0",
+    "cond": "mlp",
+    "name": "g4"
+  },
+  {
+    "arm": "G5",
+    "checkpoint": "/dev/shm/jiangtao_pamol_controlled_v1/checkpoints/G5/gen_g5v2_mlp.pt",
+    "base": "/dev/shm/jiangtao_pamol_controlled_v1/e0/data",
+    "cond_source": "e0",
+    "cond": "mlp",
+    "name": "g5v2"
+  },
+  {
+    "arm": "ORIG-D4",
+    "checkpoint": "/dev/shm/jiangtao_pamol_controlled_v1/checkpoints/ORIG-D4/gen_g0_mlp.pt",
+    "base": "/dev/shm/jiangtao_pamol_controlled_v1/d4/data",
+    "cond_source": "e0",
+    "cond": "mlp",
+    "name": "g0"
+  },
+  {
+    "arm": "ORIG-E1",
+    "checkpoint": "/dev/shm/jiangtao_pamol_controlled_v1/checkpoints/ORIG-B0/gen_g0_mlp.pt",
+    "base": "/dev/shm/jiangtao_pamol_controlled_v1/e0/data",
+    "cond_source": "gcn",
+    "cond": "mlp",
+    "name": "g0"
+  },
+  {
+    "arm": "ORIG-E2",
+    "checkpoint": "/dev/shm/jiangtao_pamol_controlled_v1/checkpoints/ORIG-B0/gen_g0_mlp.pt",
+    "base": "/dev/shm/jiangtao_pamol_controlled_v1/e0/data",
+    "cond_source": "gat",
+    "cond": "mlp",
+    "name": "g0"
+  },
+  {
+    "arm": "ORIG-E3",
+    "checkpoint": "/dev/shm/jiangtao_pamol_controlled_v1/checkpoints/ORIG-B0/gen_g0_mlp.pt",
+    "base": "/dev/shm/jiangtao_pamol_controlled_v1/e0/data",
+    "cond_source": "sage",
+    "cond": "mlp",
+    "name": "g0"
+  },
+  {
+    "arm": "ORIG-E4-VERIFIED",
+    "checkpoint": "/dev/shm/jiangtao_pamol_controlled_v1/checkpoints/ORIG-B0/gen_g0_mlp.pt",
+    "base": "/dev/shm/jiangtao_pamol_controlled_v1/e0/data",
+    "cond_source": "egnn",
+    "cond": "mlp",
+    "name": "g0"
+  },
+  {
+    "arm": "ORIG-E5",
+    "checkpoint": "/dev/shm/jiangtao_pamol_controlled_v1/checkpoints/ORIG-B0/gen_g0_mlp.pt",
+    "base": "/dev/shm/jiangtao_pamol_controlled_v1/e0/data",
+    "cond_source": "esm2",
+    "cond": "mlp",
+    "name": "g0"
+  },
+  {
+    "arm": "ORIG-E6",
+    "checkpoint": "/dev/shm/jiangtao_pamol_controlled_v1/checkpoints/ORIG-B0/gen_g0_mlp.pt",
+    "base": "/dev/shm/jiangtao_pamol_controlled_v1/e0/data",
+    "cond_source": "prott5",
+    "cond": "mlp",
+    "name": "g0"
+  },
+  {
+    "arm": "ORIG-E7",
+    "checkpoint": "/dev/shm/jiangtao_pamol_controlled_v1/checkpoints/ORIG-B0/gen_g0_mlp.pt",
+    "base": "/dev/shm/jiangtao_pamol_controlled_v1/e0/data",
+    "cond_source": "bilstm",
+    "cond": "mlp",
+    "name": "g0"
+  },
+  {
+    "arm": "ORIG-E7-G0",
+    "checkpoint": "/dev/shm/jiangtao_pamol_controlled_v1/checkpoints/ORIG-E7-G0/gen_g0_mlp.pt",
+    "base": "/dev/shm/jiangtao_pamol_controlled_v1/e0/data",
+    "cond_source": "bilstm",
+    "cond": "mlp",
+    "name": "g0"
+  },
+  {
+    "arm": "ORIG-E7-G1",
+    "checkpoint": "/dev/shm/jiangtao_pamol_controlled_v1/checkpoints/ORIG-E7-G1/gen_g1deep_mlp.pt",
+    "base": "/dev/shm/jiangtao_pamol_controlled_v1/e0/data",
+    "cond_source": "bilstm",
+    "cond": "mlp",
+    "name": "g1deep"
+  },
+  {
+    "arm": "ORIG-E7-G2",
+    "checkpoint": "/dev/shm/jiangtao_pamol_controlled_v1/checkpoints/ORIG-E7-G2/gen_g2_mlp.pt",
+    "base": "/dev/shm/jiangtao_pamol_controlled_v1/e0/data",
+    "cond_source": "bilstm",
+    "cond": "mlp",
+    "name": "g2"
+  },
+  {
+    "arm": "ORIG-E8",
+    "checkpoint": "/dev/shm/jiangtao_pamol_controlled_v1/checkpoints/ORIG-B0/gen_g0_mlp.pt",
+    "base": "/dev/shm/jiangtao_pamol_controlled_v1/e0/data",
+    "cond_source": "transformer",
+    "cond": "mlp",
+    "name": "g0"
+  },
+  {
+    "arm": "ORIG-E8-G0",
+    "checkpoint": "/dev/shm/jiangtao_pamol_controlled_v1/checkpoints/ORIG-E8-G0/gen_g0_mlp.pt",
+    "base": "/dev/shm/jiangtao_pamol_controlled_v1/e0/data",
+    "cond_source": "transformer",
+    "cond": "mlp",
+    "name": "g0"
+  },
+  {
+    "arm": "ORIG-E8-G1",
+    "checkpoint": "/dev/shm/jiangtao_pamol_controlled_v1/checkpoints/ORIG-E8-G1/gen_g1deep_mlp.pt",
+    "base": "/dev/shm/jiangtao_pamol_controlled_v1/e0/data",
+    "cond_source": "transformer",
+    "cond": "mlp",
+    "name": "g1deep"
+  },
+  {
+    "arm": "ORIG-E8-G2",
+    "checkpoint": "/dev/shm/jiangtao_pamol_controlled_v1/checkpoints/ORIG-E8-G2/gen_g2_mlp.pt",
+    "base": "/dev/shm/jiangtao_pamol_controlled_v1/e0/data",
+    "cond_source": "transformer",
+    "cond": "mlp",
+    "name": "g2"
+  },
+  {
+    "arm": "ORIG-G1-C1",
+    "checkpoint": "/dev/shm/jiangtao_pamol_controlled_v1/checkpoints/ORIG-G1-C1/gen_g1deep_concat.pt",
+    "base": "/dev/shm/jiangtao_pamol_controlled_v1/e0/data",
+    "cond_source": "e0",
+    "cond": "concat",
+    "name": "g1deep"
+  },
+  {
+    "arm": "ORIG-G1-C2",
+    "checkpoint": "/dev/shm/jiangtao_pamol_controlled_v1/checkpoints/ORIG-G1-C2/gen_g1deep_linear.pt",
+    "base": "/dev/shm/jiangtao_pamol_controlled_v1/e0/data",
+    "cond_source": "e0",
+    "cond": "linear",
+    "name": "g1deep"
+  },
+  {
+    "arm": "ORIG-G2",
+    "checkpoint": "/dev/shm/jiangtao_pamol_controlled_v1/checkpoints/ORIG-G2/gen_g2_mlp.pt",
+    "base": "/dev/shm/jiangtao_pamol_controlled_v1/e0/data",
+    "cond_source": "e0",
+    "cond": "mlp",
+    "name": "g2"
+  },
+  {
+    "arm": "ORIG-G3",
+    "checkpoint": "/dev/shm/jiangtao_pamol_controlled_v1/checkpoints/ORIG-G3/gen_g3_mlp.pt",
+    "base": "/dev/shm/jiangtao_pamol_controlled_v1/e0/data",
+    "cond_source": "e0",
+    "cond": "mlp",
+    "name": "g3"
+  }
+]

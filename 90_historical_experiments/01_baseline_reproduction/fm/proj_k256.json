@@ -1,0 +1,7 @@
+{
+ "k": 256,
+ "rows_fit": 40000,
+ "explained_total": 0.99998,
+ "residual_norm_median": 0.1087,
+ "proj_norm_median": 21.317
+}

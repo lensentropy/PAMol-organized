@@ -1,0 +1,613 @@
+{
+ "0": {
+  "key": "BSD_ASPTE_1_130_0",
+  "receptor_pdbqt": "/root/autodl-tmp/work/docking/00_BSD_ASPTE_1_130_0/receptor.pdbqt",
+  "box": [
+   24.556,
+   34.527,
+   104.844,
+   26.3,
+   20.0,
+   20.0
+  ],
+  "ref_vina": -7.2
+ },
+ "1": {
+  "key": "GLMU_STRPN_2_459_0",
+  "receptor_pdbqt": "/root/autodl-tmp/work/docking/01_GLMU_STRPN_2_459_0/receptor.pdbqt",
+  "box": [
+   43.822,
+   37.296,
+   83.924,
+   20.0,
+   20.0,
+   23.1
+  ],
+  "ref_vina": -7.2
+ },
+ "2": {
+  "key": "GRK4_HUMAN_1_578_0",
+  "receptor_pdbqt": "/root/autodl-tmp/work/docking/02_GRK4_HUMAN_1_578_0/receptor.pdbqt",
+  "box": [
+   32.198,
+   27.811,
+   35.88,
+   20.0,
+   20.0,
+   21.5
+  ],
+  "ref_vina": -6.7
+ },
+ "3": {
+  "key": "HDAC8_HUMAN_1_377_0",
+  "receptor_pdbqt": "/root/autodl-tmp/work/docking/03_HDAC8_HUMAN_1_377_0/receptor.pdbqt",
+  "box": [
+   -21.057,
+   -5.663,
+   3.14,
+   23.8,
+   20.0,
+   20.0
+  ],
+  "ref_vina": -6.0
+ },
+ "4": {
+  "key": "HDHA_ECOLI_1_255_0",
+  "receptor_pdbqt": "/root/autodl-tmp/work/docking/04_HDHA_ECOLI_1_255_0/receptor.pdbqt",
+  "box": [
+   22.755,
+   9.868,
+   -12.675,
+   20.0,
+   20.0,
+   20.0
+  ],
+  "ref_vina": -9.2
+ },
+ "5": {
+  "key": "HMD_METJA_1_358_0",
+  "receptor_pdbqt": "/root/autodl-tmp/work/docking/05_HMD_METJA_1_358_0/receptor.pdbqt",
+  "box": [
+   22.821,
+   9.296,
+   31.729,
+   25.5,
+   20.0,
+   20.9
+  ],
+  "ref_vina": -9.2
+ },
+ "6": {
+  "key": "IPMK_HUMAN_49_416_0",
+  "receptor_pdbqt": "/root/autodl-tmp/work/docking/06_IPMK_HUMAN_49_416_0/receptor.pdbqt",
+  "box": [
+   7.412,
+   24.953,
+   27.019,
+   20.0,
+   20.0,
+   20.0
+  ],
+  "ref_vina": -5.7
+ },
+ "7": {
+  "key": "CD38_HUMAN_44_300_0",
+  "receptor_pdbqt": "/root/autodl-tmp/work/docking/07_CD38_HUMAN_44_300_0/receptor.pdbqt",
+  "box": [
+   5.309,
+   0.154,
+   1.609,
+   20.6,
+   20.0,
+   20.0
+  ],
+  "ref_vina": -8.7
+ },
+ "8": {
+  "key": "KS6A3_HUMAN_41_357_0",
+  "receptor_pdbqt": "/root/autodl-tmp/work/docking/08_KS6A3_HUMAN_41_357_0/receptor.pdbqt",
+  "box": [
+   -13.417,
+   3.073,
+   -21.793,
+   20.7,
+   20.0,
+   20.0
+  ],
+  "ref_vina": -7.6
+ },
+ "9": {
+  "key": "M3K14_HUMAN_321_678_0",
+  "receptor_pdbqt": "/root/autodl-tmp/work/docking/09_M3K14_HUMAN_321_678_0/receptor.pdbqt",
+  "box": [
+   -7.152,
+   30.582,
+   -2.996,
+   20.0,
+   20.0,
+   20.4
+  ],
+  "ref_vina": -7.1
+ },
+ "10": {
+  "key": "NAGZ_VIBCH_1_330_0",
+  "receptor_pdbqt": "/root/autodl-tmp/work/docking/10_NAGZ_VIBCH_1_330_0/receptor.pdbqt",
+  "box": [
+   3.956,
+   -11.219,
+   9.723,
+   20.0,
+   22.0,
+   20.0
+  ],
+  "ref_vina": -5.7
+ },
+ "11": {
+  "key": "NEP_HUMAN_54_750_0",
+  "receptor_pdbqt": "/root/autodl-tmp/work/docking/11_NEP_HUMAN_54_750_0/receptor.pdbqt",
+  "box": [
+   32.323,
+   3.188,
+   -6.451,
+   22.6,
+   20.0,
+   20.0
+  ],
+  "ref_vina": -8.3
+ },
+ "12": {
+  "key": "NR1H4_HUMAN_258_486_0",
+  "receptor_pdbqt": "/root/autodl-tmp/work/docking/12_NR1H4_HUMAN_258_486_0/receptor.pdbqt",
+  "box": [
+   32.87,
+   28.224,
+   -2.559,
+   20.0,
+   22.3,
+   22.6
+  ],
+  "ref_vina": -9.6
+ },
+ "13": {
+  "key": "PA21B_PIG_23_146_0",
+  "receptor_pdbqt": "/root/autodl-tmp/work/docking/13_PA21B_PIG_23_146_0/receptor.pdbqt",
+  "box": [
+   31.342,
+   24.965,
+   3.425,
+   20.3,
+   20.0,
+   20.0
+  ],
+  "ref_vina": -10.5
+ },
+ "14": {
+  "key": "PHKG1_RABIT_6_296_ATPsite_0",
+  "receptor_pdbqt": "/root/autodl-tmp/work/docking/14_PHKG1_RABIT_6_296_ATPsite_0/receptor.pdbqt",
+  "box": [
+   11.627,
+   16.493,
+   14.518,
+   20.0,
+   21.8,
+   20.0
+  ],
+  "ref_vina": -7.9
+ },
+ "15": {
+  "key": "RG1_RAUSE_1_513_0",
+  "receptor_pdbqt": "/root/autodl-tmp/work/docking/15_RG1_RAUSE_1_513_0/receptor.pdbqt",
+  "box": [
+   -16.567,
+   21.392,
+   69.447,
+   20.0,
+   20.0,
+   22.7
+  ],
+  "ref_vina": -8.9
+ },
+ "16": {
+  "key": "ROCO4_DICDI_1009_1292_0",
+  "receptor_pdbqt": "/root/autodl-tmp/work/docking/16_ROCO4_DICDI_1009_1292_0/receptor.pdbqt",
+  "box": [
+   -4.332,
+   11.451,
+   17.004,
+   23.2,
+   20.0,
+   20.0
+  ],
+  "ref_vina": -6.5
+ },
+ "17": {
+  "key": "TBK1_HUMAN_1_303_0",
+  "receptor_pdbqt": "/root/autodl-tmp/work/docking/17_TBK1_HUMAN_1_303_0/receptor.pdbqt",
+  "box": [
+   -2.561,
+   -30.081,
+   -12.279,
+   20.0,
+   20.0,
+   22.8
+  ],
+  "ref_vina": -7.2
+ },
+ "18": {
+  "key": "VAOX_PENSI_1_560_0",
+  "receptor_pdbqt": "/root/autodl-tmp/work/docking/18_VAOX_PENSI_1_560_0/receptor.pdbqt",
+  "box": [
+   94.899,
+   47.552,
+   73.258,
+   20.6,
+   20.0,
+   20.0
+  ],
+  "ref_vina": -8.7
+ },
+ "19": {
+  "key": "EFTU1_ECOLI_2_178_0",
+  "receptor_pdbqt": "/root/autodl-tmp/work/docking/19_EFTU1_ECOLI_2_178_0/receptor.pdbqt",
+  "box": [
+   -14.967,
+   -1.681,
+   -23.065,
+   20.0,
+   21.9,
+   20.0
+  ],
+  "ref_vina": -6.3
+ },
+ "20": {
+  "key": "FKB1A_HUMAN_2_108_0",
+  "receptor_pdbqt": "/root/autodl-tmp/work/docking/20_FKB1A_HUMAN_2_108_0/receptor.pdbqt",
+  "box": [
+   4.756,
+   -39.226,
+   2.928,
+   20.0,
+   20.9,
+   23.6
+  ],
+  "ref_vina": -7.0
+ },
+ "21": {
+  "key": "IDHP_HUMAN_40_452_0",
+  "receptor_pdbqt": "/root/autodl-tmp/work/docking/21_IDHP_HUMAN_40_452_0/receptor.pdbqt",
+  "box": [
+   -1.355,
+   15.381,
+   -27.103,
+   20.0,
+   21.5,
+   20.1
+  ],
+  "ref_vina": -12.0
+ },
+ "22": {
+  "key": "MCCF_ECOLX_1_344_0",
+  "receptor_pdbqt": "/root/autodl-tmp/work/docking/22_MCCF_ECOLX_1_344_0/receptor.pdbqt",
+  "box": [
+   27.05,
+   49.887,
+   22.752,
+   20.0,
+   24.4,
+   20.0
+  ],
+  "ref_vina": -7.7
+ },
+ "23": {
+  "key": "MURA_ECOLI_1_419_catalytic_0",
+  "receptor_pdbqt": "/root/autodl-tmp/work/docking/23_MURA_ECOLI_1_419_catalytic_0/receptor.pdbqt",
+  "box": [
+   59.992,
+   -46.379,
+   114.031,
+   20.0,
+   20.0,
+   20.0
+  ],
+  "ref_vina": -6.8
+ },
+ "24": {
+  "key": "NOS1_HUMAN_302_723_0",
+  "receptor_pdbqt": "/root/autodl-tmp/work/docking/24_NOS1_HUMAN_302_723_0/receptor.pdbqt",
+  "box": [
+   8.436,
+   3.486,
+   24.323,
+   24.7,
+   20.0,
+   20.0
+  ],
+  "ref_vina": -9.5
+ },
+ "25": {
+  "key": "NOS1_HUMAN_302_723_0",
+  "receptor_pdbqt": "/root/autodl-tmp/work/docking/24_NOS1_HUMAN_302_723_0/receptor.pdbqt",
+  "box": [
+   9.022,
+   3.038,
+   25.155,
+   22.7,
+   20.0,
+   20.0
+  ],
+  "ref_vina": -8.9
+ },
+ "26": {
+  "key": "ODBB_THET8_1_324_0",
+  "receptor_pdbqt": "/root/autodl-tmp/work/docking/26_ODBB_THET8_1_324_0/receptor.pdbqt",
+  "box": [
+   31.101,
+   50.557,
+   82.194,
+   20.0,
+   22.3,
+   20.0
+  ],
+  "ref_vina": -6.0
+ },
+ "27": {
+  "key": "P2Y12_HUMAN_1_342_0",
+  "receptor_pdbqt": "/root/autodl-tmp/work/docking/27_P2Y12_HUMAN_1_342_0/receptor.pdbqt",
+  "box": [
+   -19.361,
+   -10.555,
+   11.322,
+   20.0,
+   20.0,
+   22.1
+  ],
+  "ref_vina": -7.3
+ },
+ "28": {
+  "key": "POL_FOAMV_861_1060_0",
+  "receptor_pdbqt": "/root/autodl-tmp/work/docking/28_POL_FOAMV_861_1060_0/receptor.pdbqt",
+  "box": [
+   -36.183,
+   30.633,
+   -21.612,
+   20.0,
+   24.4,
+   20.0
+  ],
+  "ref_vina": -7.1
+ },
+ "29": {
+  "key": "PYRE_BACAN_1_210_0",
+  "receptor_pdbqt": "/root/autodl-tmp/work/docking/29_PYRE_BACAN_1_210_0/receptor.pdbqt",
+  "box": [
+   48.105,
+   -11.478,
+   25.375,
+   20.0,
+   20.0,
+   20.0
+  ],
+  "ref_vina": -4.9
+ },
+ "30": {
+  "key": "SIR3_HUMAN_117_398_0",
+  "receptor_pdbqt": "/root/autodl-tmp/work/docking/30_SIR3_HUMAN_117_398_0/receptor.pdbqt",
+  "box": [
+   23.522,
+   30.073,
+   -13.949,
+   20.2,
+   20.0,
+   21.1
+  ],
+  "ref_vina": -7.4
+ },
+ "31": {
+  "key": "SQHC_ALIAD_1_631_0",
+  "receptor_pdbqt": "/root/autodl-tmp/work/docking/31_SQHC_ALIAD_1_631_0/receptor.pdbqt",
+  "box": [
+   36.325,
+   51.192,
+   43.013,
+   20.2,
+   23.5,
+   20.7
+  ],
+  "ref_vina": -12.5
+ },
+ "32": {
+  "key": "TNKS1_HUMAN_1099_1319_0",
+  "receptor_pdbqt": "/root/autodl-tmp/work/docking/32_TNKS1_HUMAN_1099_1319_0/receptor.pdbqt",
+  "box": [
+   -16.288,
+   20.103,
+   -11.338,
+   20.0,
+   20.0,
+   30.1
+  ],
+  "ref_vina": -15.4
+ },
+ "33": {
+  "key": "TNKS2_HUMAN_948_1162_0",
+  "receptor_pdbqt": "/root/autodl-tmp/work/docking/33_TNKS2_HUMAN_948_1162_0/receptor.pdbqt",
+  "box": [
+   -40.217,
+   -7.361,
+   7.707,
+   20.0,
+   25.2,
+   20.0
+  ],
+  "ref_vina": -11.9
+ },
+ "34": {
+  "key": "ABL2_HUMAN_274_551_0",
+  "receptor_pdbqt": "/root/autodl-tmp/work/docking/34_ABL2_HUMAN_274_551_0/receptor.pdbqt",
+  "box": [
+   7.278,
+   7.901,
+   22.518,
+   24.4,
+   20.0,
+   23.4
+  ],
+  "ref_vina": -9.1
+ },
+ "35": {
+  "key": "BGAT_HUMAN_63_353_0",
+  "receptor_pdbqt": "/root/autodl-tmp/work/docking/35_BGAT_HUMAN_63_353_0/receptor.pdbqt",
+  "box": [
+   18.27,
+   -9.705,
+   6.344,
+   20.0,
+   20.0,
+   20.0
+  ],
+  "ref_vina": -4.8
+ },
+ "36": {
+  "key": "AKT1_HUMAN_1_137_0",
+  "receptor_pdbqt": "/root/autodl-tmp/work/docking/36_AKT1_HUMAN_1_137_0/receptor.pdbqt",
+  "box": [
+   34.425,
+   43.469,
+   18.085,
+   27.8,
+   20.0,
+   20.0
+  ],
+  "ref_vina": -14.2
+ },
+ "37": {
+  "key": "BGL07_ORYSJ_25_504_0",
+  "receptor_pdbqt": "/root/autodl-tmp/work/docking/37_BGL07_ORYSJ_25_504_0/receptor.pdbqt",
+  "box": [
+   3.091,
+   0.73,
+   43.003,
+   20.0,
+   20.0,
+   29.9
+  ],
+  "ref_vina": -8.5
+ },
+ "38": {
+  "key": "ATS5_HUMAN_262_480_0",
+  "receptor_pdbqt": "/root/autodl-tmp/work/docking/38_ATS5_HUMAN_262_480_0/receptor.pdbqt",
+  "box": [
+   13.12,
+   8.528,
+   33.292,
+   20.0,
+   20.0,
+   20.0
+  ],
+  "ref_vina": -8.4
+ },
+ "39": {
+  "key": "BACE2_HUMAN_76_460_0",
+  "receptor_pdbqt": "/root/autodl-tmp/work/docking/39_BACE2_HUMAN_76_460_0/receptor.pdbqt",
+  "box": [
+   3.724,
+   27.688,
+   49.211,
+   20.0,
+   20.0,
+   22.2
+  ],
+  "ref_vina": -8.5
+ },
+ "40": {
+  "key": "BAPA_SPHXN_30_402_0",
+  "receptor_pdbqt": "/root/autodl-tmp/work/docking/40_BAPA_SPHXN_30_402_0/receptor.pdbqt",
+  "box": [
+   35.117,
+   -37.139,
+   7.844,
+   20.0,
+   20.0,
+   20.0
+  ],
+  "ref_vina": -7.0
+ },
+ "41": {
+  "key": "BTRN_BACCI_2_250_0",
+  "receptor_pdbqt": "/root/autodl-tmp/work/docking/41_BTRN_BACCI_2_250_0/receptor.pdbqt",
+  "box": [
+   3.609,
+   -10.334,
+   17.319,
+   20.0,
+   20.0,
+   21.6
+  ],
+  "ref_vina": -7.7
+ },
+ "42": {
+  "key": "CAT_ECOLX_1_219_0",
+  "receptor_pdbqt": "/root/autodl-tmp/work/docking/42_CAT_ECOLX_1_219_0/receptor.pdbqt",
+  "box": [
+   -12.986,
+   -26.672,
+   0.112,
+   20.0,
+   20.0,
+   20.0
+  ],
+  "ref_vina": -6.8
+ },
+ "43": {
+  "key": "CHIB_SERMA_1_499_0",
+  "receptor_pdbqt": "/root/autodl-tmp/work/docking/43_CHIB_SERMA_1_499_0/receptor.pdbqt",
+  "box": [
+   -25.113,
+   2.296,
+   -32.761,
+   22.5,
+   23.9,
+   20.3
+  ],
+  "ref_vina": -9.4
+ },
+ "44": {
+  "key": "COAA_MYCTU_1_312_0",
+  "receptor_pdbqt": "/root/autodl-tmp/work/docking/44_COAA_MYCTU_1_312_0/receptor.pdbqt",
+  "box": [
+   -6.542,
+   -53.0,
+   -18.34,
+   20.0,
+   22.9,
+   20.0
+  ],
+  "ref_vina": -6.9
+ },
+ "45": {
+  "key": "CONA_CANCT_1_237_0",
+  "receptor_pdbqt": "/root/autodl-tmp/work/docking/45_CONA_CANCT_1_237_0/receptor.pdbqt",
+  "box": [
+   64.858,
+   98.656,
+   28.369,
+   20.0,
+   20.0,
+   20.0
+  ],
+  "ref_vina": -5.4
+ },
+ "46": {
+  "key": "DYRK2_HUMAN_145_550_0",
+  "receptor_pdbqt": "/root/autodl-tmp/work/docking/46_DYRK2_HUMAN_145_550_0/receptor.pdbqt",
+  "box": [
+   44.376,
+   12.596,
+   16.305,
+   20.1,
+   20.0,
+   20.0
+  ],
+  "ref_vina": -9.6
+ }
+}

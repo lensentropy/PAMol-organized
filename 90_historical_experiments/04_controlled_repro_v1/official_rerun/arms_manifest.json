@@ -1,0 +1,552 @@
+{
+  "D1-G1": {
+    "run_dir": "/dev/shm/jiangtao_pamol_controlled_v1/runs/test/D1-G1",
+    "name": "g1",
+    "cond": "mlp",
+    "cond_source": "e0",
+    "cond_mode": "none",
+    "attempts_per_row": 1000,
+    "checkpoint": "/dev/shm/jiangtao_pamol_controlled_v1/checkpoints/G1/gen_g1_mlp.pt",
+    "checkpoint_exists": true
+  },
+  "D1-G6": {
+    "run_dir": "/dev/shm/jiangtao_pamol_controlled_v1/runs/test/D1-G6",
+    "name": "g6",
+    "cond": "mlp",
+    "cond_source": "e0",
+    "cond_mode": "none",
+    "attempts_per_row": 1000,
+    "checkpoint": "/dev/shm/jiangtao_pamol_controlled_v1/checkpoints/G6/gen_g6_mlp.pt",
+    "checkpoint_exists": true
+  },
+  "D2-G1": {
+    "run_dir": "/dev/shm/jiangtao_pamol_controlled_v1/runs/test/D2-G1",
+    "name": "g1",
+    "cond": "mlp",
+    "cond_source": "e0",
+    "cond_mode": "wrong",
+    "attempts_per_row": 1000,
+    "checkpoint": "/dev/shm/jiangtao_pamol_controlled_v1/checkpoints/G1/gen_g1_mlp.pt",
+    "checkpoint_exists": true
+  },
+  "D2-G6": {
+    "run_dir": "/dev/shm/jiangtao_pamol_controlled_v1/runs/test/D2-G6",
+    "name": "g6",
+    "cond": "mlp",
+    "cond_source": "e0",
+    "cond_mode": "wrong",
+    "attempts_per_row": 1000,
+    "checkpoint": "/dev/shm/jiangtao_pamol_controlled_v1/checkpoints/G6/gen_g6_mlp.pt",
+    "checkpoint_exists": true
+  },
+  "D4": {
+    "run_dir": "/dev/shm/jiangtao_pamol_controlled_v1/runs/test/D4",
+    "name": "g1",
+    "cond": "mlp",
+    "cond_source": "e0",
+    "cond_mode": "correct",
+    "attempts_per_row": 1000,
+    "checkpoint": "/dev/shm/jiangtao_pamol_controlled_v1/checkpoints/D4/gen_g1_mlp.pt",
+    "checkpoint_exists": true
+  },
+  "E1": {
+    "run_dir": "/dev/shm/jiangtao_pamol_controlled_v1/runs/test/E1",
+    "name": "g1",
+    "cond": "mlp",
+    "cond_source": "gcn",
+    "cond_mode": "correct",
+    "attempts_per_row": 1000,
+    "checkpoint": "/dev/shm/jiangtao_pamol_controlled_v1/checkpoints/G1/gen_g1_mlp.pt",
+    "checkpoint_exists": true
+  },
+  "E1-G1": {
+    "run_dir": "/dev/shm/jiangtao_pamol_controlled_v1/runs/test/E1-G1",
+    "name": "g1",
+    "cond": "mlp",
+    "cond_source": "gcn",
+    "cond_mode": "correct",
+    "attempts_per_row": 1000,
+    "checkpoint": "/dev/shm/jiangtao_pamol_controlled_v1/checkpoints/E1-G1/gen_g1_mlp.pt",
+    "checkpoint_exists": true
+  },
+  "E1-G3": {
+    "run_dir": "/dev/shm/jiangtao_pamol_controlled_v1/runs/test/E1-G3",
+    "name": "g3",
+    "cond": "mlp",
+    "cond_source": "gcn",
+    "cond_mode": "correct",
+    "attempts_per_row": 1000,
+    "checkpoint": "/dev/shm/jiangtao_pamol_controlled_v1/checkpoints/E1-G3/gen_g3_mlp.pt",
+    "checkpoint_exists": true
+  },
+  "E1-G6": {
+    "run_dir": "/dev/shm/jiangtao_pamol_controlled_v1/runs/test/E1-G6",
+    "name": "g6",
+    "cond": "mlp",
+    "cond_source": "gcn",
+    "cond_mode": "correct",
+    "attempts_per_row": 1000,
+    "checkpoint": "/dev/shm/jiangtao_pamol_controlled_v1/checkpoints/E1-G6/gen_g6_mlp.pt",
+    "checkpoint_exists": true
+  },
+  "E2": {
+    "run_dir": "/dev/shm/jiangtao_pamol_controlled_v1/runs/test/E2",
+    "name": "g1",
+    "cond": "mlp",
+    "cond_source": "gat",
+    "cond_mode": "correct",
+    "attempts_per_row": 1000,
+    "checkpoint": "/dev/shm/jiangtao_pamol_controlled_v1/checkpoints/G1/gen_g1_mlp.pt",
+    "checkpoint_exists": true
+  },
+  "E3": {
+    "run_dir": "/dev/shm/jiangtao_pamol_controlled_v1/runs/test/E3",
+    "name": "g1",
+    "cond": "mlp",
+    "cond_source": "sage",
+    "cond_mode": "correct",
+    "attempts_per_row": 1000,
+    "checkpoint": "/dev/shm/jiangtao_pamol_controlled_v1/checkpoints/G1/gen_g1_mlp.pt",
+    "checkpoint_exists": true
+  },
+  "E3-G1": {
+    "run_dir": "/dev/shm/jiangtao_pamol_controlled_v1/runs/test/E3-G1",
+    "name": "g1",
+    "cond": "mlp",
+    "cond_source": "sage",
+    "cond_mode": "correct",
+    "attempts_per_row": 1000,
+    "checkpoint": "/dev/shm/jiangtao_pamol_controlled_v1/checkpoints/E3-G1/gen_g1_mlp.pt",
+    "checkpoint_exists": true
+  },
+  "E3-G3": {
+    "run_dir": "/dev/shm/jiangtao_pamol_controlled_v1/runs/test/E3-G3",
+    "name": "g3",
+    "cond": "mlp",
+    "cond_source": "sage",
+    "cond_mode": "correct",
+    "attempts_per_row": 1000,
+    "checkpoint": "/dev/shm/jiangtao_pamol_controlled_v1/checkpoints/E3-G3/gen_g3_mlp.pt",
+    "checkpoint_exists": true
+  },
+  "E3-G6": {
+    "run_dir": "/dev/shm/jiangtao_pamol_controlled_v1/runs/test/E3-G6",
+    "name": "g6",
+    "cond": "mlp",
+    "cond_source": "sage",
+    "cond_mode": "correct",
+    "attempts_per_row": 1000,
+    "checkpoint": "/dev/shm/jiangtao_pamol_controlled_v1/checkpoints/E3-G6/gen_g6_mlp.pt",
+    "checkpoint_exists": true
+  },
+  "E4": {
+    "run_dir": "/dev/shm/jiangtao_pamol_controlled_v1/runs/test/E4",
+    "name": "g1",
+    "cond": "mlp",
+    "cond_source": "egnn",
+    "cond_mode": "correct",
+    "attempts_per_row": 1000,
+    "checkpoint": "/dev/shm/jiangtao_pamol_controlled_v1/checkpoints/G1/gen_g1_mlp.pt",
+    "checkpoint_exists": true
+  },
+  "E5": {
+    "run_dir": "/dev/shm/jiangtao_pamol_controlled_v1/runs/test/E5",
+    "name": "g1",
+    "cond": "mlp",
+    "cond_source": "esm2",
+    "cond_mode": "correct",
+    "attempts_per_row": 1000,
+    "checkpoint": "/dev/shm/jiangtao_pamol_controlled_v1/checkpoints/G1/gen_g1_mlp.pt",
+    "checkpoint_exists": true
+  },
+  "E6": {
+    "run_dir": "/dev/shm/jiangtao_pamol_controlled_v1/runs/test/E6",
+    "name": "g1",
+    "cond": "mlp",
+    "cond_source": "prott5",
+    "cond_mode": "correct",
+    "attempts_per_row": 1000,
+    "checkpoint": "/dev/shm/jiangtao_pamol_controlled_v1/checkpoints/G1/gen_g1_mlp.pt",
+    "checkpoint_exists": true
+  },
+  "E7": {
+    "run_dir": "/dev/shm/jiangtao_pamol_controlled_v1/runs/test/E7",
+    "name": "g1",
+    "cond": "mlp",
+    "cond_source": "bilstm",
+    "cond_mode": "correct",
+    "attempts_per_row": 1000,
+    "checkpoint": "/dev/shm/jiangtao_pamol_controlled_v1/checkpoints/G1/gen_g1_mlp.pt",
+    "checkpoint_exists": true
+  },
+  "E8": {
+    "run_dir": "/dev/shm/jiangtao_pamol_controlled_v1/runs/test/E8",
+    "name": "g1",
+    "cond": "mlp",
+    "cond_source": "transformer",
+    "cond_mode": "correct",
+    "attempts_per_row": 1000,
+    "checkpoint": "/dev/shm/jiangtao_pamol_controlled_v1/checkpoints/G1/gen_g1_mlp.pt",
+    "checkpoint_exists": true
+  },
+  "G1": {
+    "run_dir": "/dev/shm/jiangtao_pamol_controlled_v1/runs/test/G1",
+    "name": "g1",
+    "cond": "mlp",
+    "cond_source": "e0",
+    "cond_mode": "correct",
+    "attempts_per_row": 1000,
+    "checkpoint": "/dev/shm/jiangtao_pamol_controlled_v1/checkpoints/G1/gen_g1_mlp.pt",
+    "checkpoint_exists": true
+  },
+  "G1-C1": {
+    "run_dir": "/dev/shm/jiangtao_pamol_controlled_v1/runs/test/G1-C1",
+    "name": "g1",
+    "cond": "concat",
+    "cond_source": "e0",
+    "cond_mode": "correct",
+    "attempts_per_row": 1000,
+    "checkpoint": "/dev/shm/jiangtao_pamol_controlled_v1/checkpoints/G1-C1/gen_g1_concat.pt",
+    "checkpoint_exists": true
+  },
+  "G1-C2": {
+    "run_dir": "/dev/shm/jiangtao_pamol_controlled_v1/runs/test/G1-C2",
+    "name": "g1",
+    "cond": "linear",
+    "cond_source": "e0",
+    "cond_mode": "correct",
+    "attempts_per_row": 1000,
+    "checkpoint": "/dev/shm/jiangtao_pamol_controlled_v1/checkpoints/G1-C2/gen_g1_linear.pt",
+    "checkpoint_exists": true
+  },
+  "G2": {
+    "run_dir": "/dev/shm/jiangtao_pamol_controlled_v1/runs/test/G2",
+    "name": "g2",
+    "cond": "mlp",
+    "cond_source": "e0",
+    "cond_mode": "correct",
+    "attempts_per_row": 1000,
+    "checkpoint": "/dev/shm/jiangtao_pamol_controlled_v1/checkpoints/G2/gen_g2_mlp.pt",
+    "checkpoint_exists": true
+  },
+  "G3": {
+    "run_dir": "/dev/shm/jiangtao_pamol_controlled_v1/runs/test/G3",
+    "name": "g3",
+    "cond": "mlp",
+    "cond_source": "e0",
+    "cond_mode": "correct",
+    "attempts_per_row": 1000,
+    "checkpoint": "/dev/shm/jiangtao_pamol_controlled_v1/checkpoints/G3/gen_g3_mlp.pt",
+    "checkpoint_exists": true
+  },
+  "G4": {
+    "run_dir": "/dev/shm/jiangtao_pamol_controlled_v1/runs/test/G4",
+    "name": "g4",
+    "cond": "mlp",
+    "cond_source": "e0",
+    "cond_mode": "correct",
+    "attempts_per_row": 1000,
+    "checkpoint": "/dev/shm/jiangtao_pamol_controlled_v1/checkpoints/G4/gen_g4_mlp.pt",
+    "checkpoint_exists": true
+  },
+  "G5": {
+    "run_dir": "/dev/shm/jiangtao_pamol_controlled_v1/runs/test/G5",
+    "name": "g5v2",
+    "cond": "mlp",
+    "cond_source": "e0",
+    "cond_mode": "correct",
+    "attempts_per_row": 1000,
+    "checkpoint": "/dev/shm/jiangtao_pamol_controlled_v1/checkpoints/G5/gen_g5v2_mlp.pt",
+    "checkpoint_exists": true
+  },
+  "G6": {
+    "run_dir": "/dev/shm/jiangtao_pamol_controlled_v1/runs/test/G6",
+    "name": "g6",
+    "cond": "mlp",
+    "cond_source": "e0",
+    "cond_mode": "correct",
+    "attempts_per_row": 1000,
+    "checkpoint": "/dev/shm/jiangtao_pamol_controlled_v1/checkpoints/G6/gen_g6_mlp.pt",
+    "checkpoint_exists": true
+  },
+  "ORIG-B0": {
+    "run_dir": "/dev/shm/jiangtao_pamol_controlled_v1/runs/test/ORIG-B0",
+    "name": "g0",
+    "cond": "mlp",
+    "cond_source": "e0",
+    "cond_mode": "correct",
+    "attempts_per_row": 1000,
+    "checkpoint": "/dev/shm/jiangtao_pamol_controlled_v1/checkpoints/ORIG-B0/gen_g0_mlp.pt",
+    "checkpoint_exists": true
+  },
+  "ORIG-B1-REPLAY": {
+    "run_dir": "/dev/shm/jiangtao_pamol_controlled_v1/runs/test/ORIG-B1-REPLAY",
+    "name": "b1_replay",
+    "cond": null,
+    "cond_source": null,
+    "cond_mode": null,
+    "attempts_per_row": 1000,
+    "checkpoint": "/home/jiangtao/work/pamol-legacy/work/official/PAMol/storage/cross_dock/mol_cross/2000_generator.pth",
+    "checkpoint_exists": false
+  },
+  "ORIG-D1-G0": {
+    "run_dir": "/dev/shm/jiangtao_pamol_controlled_v1/runs/test/ORIG-D1-G0",
+    "name": "g0",
+    "cond": "mlp",
+    "cond_source": "e0",
+    "cond_mode": "none",
+    "attempts_per_row": 1000,
+    "checkpoint": "/dev/shm/jiangtao_pamol_controlled_v1/checkpoints/ORIG-B0/gen_g0_mlp.pt",
+    "checkpoint_exists": true
+  },
+  "ORIG-D2-G0": {
+    "run_dir": "/dev/shm/jiangtao_pamol_controlled_v1/runs/test/ORIG-D2-G0",
+    "name": "g0",
+    "cond": "mlp",
+    "cond_source": "e0",
+    "cond_mode": "wrong",
+    "attempts_per_row": 1000,
+    "checkpoint": "/dev/shm/jiangtao_pamol_controlled_v1/checkpoints/ORIG-B0/gen_g0_mlp.pt",
+    "checkpoint_exists": true
+  },
+  "ORIG-D4": {
+    "run_dir": "/dev/shm/jiangtao_pamol_controlled_v1/runs/test/ORIG-D4",
+    "name": "g0",
+    "cond": "mlp",
+    "cond_source": "e0",
+    "cond_mode": "correct",
+    "attempts_per_row": 1000,
+    "checkpoint": "/dev/shm/jiangtao_pamol_controlled_v1/checkpoints/ORIG-D4/gen_g0_mlp.pt",
+    "checkpoint_exists": true
+  },
+  "ORIG-E1": {
+    "run_dir": "/dev/shm/jiangtao_pamol_controlled_v1/runs/test/ORIG-E1",
+    "name": "g0",
+    "cond": "mlp",
+    "cond_source": "gcn",
+    "cond_mode": "correct",
+    "attempts_per_row": 1000,
+    "checkpoint": "/dev/shm/jiangtao_pamol_controlled_v1/checkpoints/ORIG-B0/gen_g0_mlp.pt",
+    "checkpoint_exists": true
+  },
+  "ORIG-E2": {
+    "run_dir": "/dev/shm/jiangtao_pamol_controlled_v1/runs/test/ORIG-E2",
+    "name": "g0",
+    "cond": "mlp",
+    "cond_source": "gat",
+    "cond_mode": "correct",
+    "attempts_per_row": 1000,
+    "checkpoint": "/dev/shm/jiangtao_pamol_controlled_v1/checkpoints/ORIG-B0/gen_g0_mlp.pt",
+    "checkpoint_exists": true
+  },
+  "ORIG-E3": {
+    "run_dir": "/dev/shm/jiangtao_pamol_controlled_v1/runs/test/ORIG-E3",
+    "name": "g0",
+    "cond": "mlp",
+    "cond_source": "sage",
+    "cond_mode": "correct",
+    "attempts_per_row": 1000,
+    "checkpoint": "/dev/shm/jiangtao_pamol_controlled_v1/checkpoints/ORIG-B0/gen_g0_mlp.pt",
+    "checkpoint_exists": true
+  },
+  "ORIG-E4": {
+    "run_dir": "/dev/shm/jiangtao_pamol_controlled_v1/runs/test/ORIG-E4",
+    "name": "g0",
+    "cond": "mlp",
+    "cond_source": "egnn",
+    "cond_mode": "correct",
+    "attempts_per_row": 1000,
+    "checkpoint": "/dev/shm/jiangtao_pamol_controlled_v1/checkpoints/ORIG-B0/gen_g0_mlp.pt",
+    "checkpoint_exists": true
+  },
+  "ORIG-E4-VERIFIED": {
+    "run_dir": "/dev/shm/jiangtao_pamol_controlled_v1/runs/test/ORIG-E4-VERIFIED",
+    "name": "g0",
+    "cond": "mlp",
+    "cond_source": "egnn",
+    "cond_mode": "correct",
+    "attempts_per_row": 1000,
+    "checkpoint": "/dev/shm/jiangtao_pamol_controlled_v1/checkpoints/ORIG-B0/gen_g0_mlp.pt",
+    "checkpoint_exists": true
+  },
+  "ORIG-E5": {
+    "run_dir": "/dev/shm/jiangtao_pamol_controlled_v1/runs/test/ORIG-E5",
+    "name": "g0",
+    "cond": "mlp",
+    "cond_source": "esm2",
+    "cond_mode": "correct",
+    "attempts_per_row": 1000,
+    "checkpoint": "/dev/shm/jiangtao_pamol_controlled_v1/checkpoints/ORIG-B0/gen_g0_mlp.pt",
+    "checkpoint_exists": true
+  },
+  "ORIG-E6": {
+    "run_dir": "/dev/shm/jiangtao_pamol_controlled_v1/runs/test/ORIG-E6",
+    "name": "g0",
+    "cond": "mlp",
+    "cond_source": "prott5",
+    "cond_mode": "correct",
+    "attempts_per_row": 1000,
+    "checkpoint": "/dev/shm/jiangtao_pamol_controlled_v1/checkpoints/ORIG-B0/gen_g0_mlp.pt",
+    "checkpoint_exists": true
+  },
+  "ORIG-E7": {
+    "run_dir": "/dev/shm/jiangtao_pamol_controlled_v1/runs/test/ORIG-E7",
+    "name": "g0",
+    "cond": "mlp",
+    "cond_source": "bilstm",
+    "cond_mode": "correct",
+    "attempts_per_row": 1000,
+    "checkpoint": "/dev/shm/jiangtao_pamol_controlled_v1/checkpoints/ORIG-B0/gen_g0_mlp.pt",
+    "checkpoint_exists": true
+  },
+  "ORIG-E7-G0": {
+    "run_dir": "/dev/shm/jiangtao_pamol_controlled_v1/runs/test/ORIG-E7-G0",
+    "name": "g0",
+    "cond": "mlp",
+    "cond_source": "bilstm",
+    "cond_mode": "correct",
+    "attempts_per_row": 1000,
+    "checkpoint": "/dev/shm/jiangtao_pamol_controlled_v1/checkpoints/ORIG-E7-G0/gen_g0_mlp.pt",
+    "checkpoint_exists": true
+  },
+  "ORIG-E7-G1": {
+    "run_dir": "/dev/shm/jiangtao_pamol_controlled_v1/runs/test/ORIG-E7-G1",
+    "name": "g1deep",
+    "cond": "mlp",
+    "cond_source": "bilstm",
+    "cond_mode": "correct",
+    "attempts_per_row": 1000,
+    "checkpoint": "/dev/shm/jiangtao_pamol_controlled_v1/checkpoints/ORIG-E7-G1/gen_g1deep_mlp.pt",
+    "checkpoint_exists": true
+  },
+  "ORIG-E7-G2": {
+    "run_dir": "/dev/shm/jiangtao_pamol_controlled_v1/runs/test/ORIG-E7-G2",
+    "name": "g2",
+    "cond": "mlp",
+    "cond_source": "bilstm",
+    "cond_mode": "correct",
+    "attempts_per_row": 1000,
+    "checkpoint": "/dev/shm/jiangtao_pamol_controlled_v1/checkpoints/ORIG-E7-G2/gen_g2_mlp.pt",
+    "checkpoint_exists": true
+  },
+  "ORIG-E8": {
+    "run_dir": "/dev/shm/jiangtao_pamol_controlled_v1/runs/test/ORIG-E8",
+    "name": "g0",
+    "cond": "mlp",
+    "cond_source": "transformer",
+    "cond_mode": "correct",
+    "attempts_per_row": 1000,
+    "checkpoint": "/dev/shm/jiangtao_pamol_controlled_v1/checkpoints/ORIG-B0/gen_g0_mlp.pt",
+    "checkpoint_exists": true
+  },
+  "ORIG-E8-G0": {
+    "run_dir": "/dev/shm/jiangtao_pamol_controlled_v1/runs/test/ORIG-E8-G0",
+    "name": "g0",
+    "cond": "mlp",
+    "cond_source": "transformer",
+    "cond_mode": "correct",
+    "attempts_per_row": 1000,
+    "checkpoint": "/dev/shm/jiangtao_pamol_controlled_v1/checkpoints/ORIG-E8-G0/gen_g0_mlp.pt",
+    "checkpoint_exists": true
+  },
+  "ORIG-E8-G1": {
+    "run_dir": "/dev/shm/jiangtao_pamol_controlled_v1/runs/test/ORIG-E8-G1",
+    "name": "g1deep",
+    "cond": "mlp",
+    "cond_source": "transformer",
+    "cond_mode": "correct",
+    "attempts_per_row": 1000,
+    "checkpoint": "/dev/shm/jiangtao_pamol_controlled_v1/checkpoints/ORIG-E8-G1/gen_g1deep_mlp.pt",
+    "checkpoint_exists": true
+  },
+  "ORIG-E8-G2": {
+    "run_dir": "/dev/shm/jiangtao_pamol_controlled_v1/runs/test/ORIG-E8-G2",
+    "name": "g2",
+    "cond": "mlp",
+    "cond_source": "transformer",
+    "cond_mode": "correct",
+    "attempts_per_row": 1000,
+    "checkpoint": "/dev/shm/jiangtao_pamol_controlled_v1/checkpoints/ORIG-E8-G2/gen_g2_mlp.pt",
+    "checkpoint_exists": true
+  },
+  "ORIG-G1": {
+    "run_dir": "/dev/shm/jiangtao_pamol_controlled_v1/runs/test/ORIG-G1",
+    "name": "g1deep",
+    "cond": "mlp",
+    "cond_source": "e0",
+    "cond_mode": "correct",
+    "attempts_per_row": 1000,
+    "checkpoint": "/dev/shm/jiangtao_pamol_controlled_v1/checkpoints/ORIG-G1/gen_g1deep_mlp.pt",
+    "checkpoint_exists": true
+  },
+  "ORIG-G1-C1": {
+    "run_dir": "/dev/shm/jiangtao_pamol_controlled_v1/runs/test/ORIG-G1-C1",
+    "name": "g1deep",
+    "cond": "concat",
+    "cond_source": "e0",
+    "cond_mode": "correct",
+    "attempts_per_row": 1000,
+    "checkpoint": "/dev/shm/jiangtao_pamol_controlled_v1/checkpoints/ORIG-G1-C1/gen_g1deep_concat.pt",
+    "checkpoint_exists": true
+  },
+  "ORIG-G1-C2": {
+    "run_dir": "/dev/shm/jiangtao_pamol_controlled_v1/runs/test/ORIG-G1-C2",
+    "name": "g1deep",
+    "cond": "linear",
+    "cond_source": "e0",
+    "cond_mode": "correct",
+    "attempts_per_row": 1000,
+    "checkpoint": "/dev/shm/jiangtao_pamol_controlled_v1/checkpoints/ORIG-G1-C2/gen_g1deep_linear.pt",
+    "checkpoint_exists": true
+  },
+  "ORIG-G2": {
+    "run_dir": "/dev/shm/jiangtao_pamol_controlled_v1/runs/test/ORIG-G2",
+    "name": "g2",
+    "cond": "mlp",
+    "cond_source": "e0",
+    "cond_mode": "correct",
+    "attempts_per_row": 1000,
+    "checkpoint": "/dev/shm/jiangtao_pamol_controlled_v1/checkpoints/ORIG-G2/gen_g2_mlp.pt",
+    "checkpoint_exists": true
+  },
+  "ORIG-G3": {
+    "run_dir": "/dev/shm/jiangtao_pamol_controlled_v1/runs/test/ORIG-G3",
+    "name": "g3",
+    "cond": "mlp",
+    "cond_source": "e0",
+    "cond_mode": "correct",
+    "attempts_per_row": 1000,
+    "checkpoint": "/dev/shm/jiangtao_pamol_controlled_v1/checkpoints/ORIG-G3/gen_g3_mlp.pt",
+    "checkpoint_exists": true
+  },
+  "U-G0": {
+    "run_dir": "/home/jiangtao/pamol-controlled-repro-v1/unimol_res/runs/test/U-G0",
+    "name": "g0",
+    "cond": "mlp",
+    "cond_source": "uni",
+    "cond_mode": "correct",
+    "attempts_per_row": 1000,
+    "checkpoint": "/dev/shm/jiangtao_pamol_controlled_v1/checkpoints/ORIG-B0/gen_g0_mlp.pt",
+    "checkpoint_exists": true
+  },
+  "U-G1": {
+    "run_dir": "/home/jiangtao/pamol-controlled-repro-v1/unimol_res/runs/test/U-G1",
+    "name": "g1deep",
+    "cond": "mlp",
+    "cond_source": "uni",
+    "cond_mode": "correct",
+    "attempts_per_row": 1000,
+    "checkpoint": "/dev/shm/jiangtao_pamol_controlled_v1/checkpoints/ORIG-G1/gen_g1deep_mlp.pt",
+    "checkpoint_exists": true
+  },
+  "U-G6": {
+    "run_dir": "/home/jiangtao/pamol-controlled-repro-v1/unimol_res/runs/test/U-G6",
+    "name": "g6",
+    "cond": "mlp",
+    "cond_source": "uni",
+    "cond_mode": "correct",
+    "attempts_per_row": 1000,
+    "checkpoint": "/dev/shm/jiangtao_pamol_controlled_v1/checkpoints/G6/gen_g6_mlp.pt",
+    "checkpoint_exists": true
+  }
+}
